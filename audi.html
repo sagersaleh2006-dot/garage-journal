@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projektplan, verktyg, kostnader och guider för Audi A3 8L 1.8T.">
+    <title>Audi A3 8L 1.8T – Garage Journal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Hoppa till innehållet</a>
+
+    <!-- Samma header och meny som på startsidan -->
+    <header class="header" id="home">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="Garage Journal – startsida" width="190" height="54">
+            </a>
+            <nav class="menu" aria-label="Huvudmeny">
+                <a href="index.html">Hem</a>
+                <a href="index.html#projects">Bilprojekt</a>
+                <a href="index.html#workshop">Verkstad</a>
+                <a href="index.html#guides">Guider</a>
+                <a href="index.html#roadmap">Projektplan</a>
+                <a href="index.html#about">Om sidan</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Hero använder samma Grid och färger som startsidan -->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <p class="eyebrow">01 HUVUDPROJEKT</p>
+                    <h1>Audi A3 8L 1.8T</h1>
+                    <p class="spec">1997 · Gul · 3 dörrar</p>
+                    <p>Min egen bil. Målet är att först få en bra grund med service och underhåll, sedan förbättra karossen, utseendet och andra detaljer.</p>
+                    <a class="button" href="#plan">Visa hela projektplanen</a>
+                </div>
+                <figure class="hero-image">
+                    <img src="images/audi.webp" alt="Gul Audi A3 8L med tre dörrar" width="1200" height="900">
+                    <figcaption>Audi A3 8L 1.8T – projektöversikt</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Länkarna gör det enkelt att hitta en viss del av projektet -->
+        <nav class="container project-nav" aria-label="Projektsidans innehåll">
+            <a href="index.html#projects">Alla bilprojekt</a>
+            <a href="#plan">Byggplan</a>
+            <a href="#jobs">Arbeten och guider</a>
+            <a href="#budget">Kostnader och inköp</a>
+            <a href="#log">Arbetslogg</a>
+        </nav>
+
+        <section class="section container" id="plan">
+            <p class="eyebrow">PROJECT ROADMAP</p>
+            <h2>Projektet från början till slut</h2>
+            <h3>Utgångsläge</h3>
+            <p>Dokumentera bilens skick, servicehistorik, motorkod, växellåda och eventuella fel innan delar beställs.</p>
+            <p class="intro">Planerad ordning. Stegen kan ändras när jag lär mig mer om bilen.</p>
+            <!-- Ol visar arbetsstegen i den ordning jag planerar att genomföra dem -->
+            <ol class="roadmap-container">
+                <li><h3>Utgångsläge</h3><p>Fotografera bilen, kontrollera servicehistoriken och skriv en lista över fel och behov.</p></li>
+                <li><h3>Service</h3><p>Planera tändstift, växellådsolja och övrigt underhåll efter bilens specifikation.</p></li>
+                <li><h3>Kaross och bilvård</h3><p>Undersök rost, planera lackarbete och polering.</p></li>
+                <li><h3>Uppgraderingar</h3><p>Undersök insug och godkänd LED-belysning. Kontrollera regler, passform och säkerhet först.</p></li>
+                <li><h3>Slutkontroll</h3><p>Kontrollera resultatet, dokumentera kostnader och jämför före och efter.</p></li>
+            </ol>
+            <p class="note">Innan ändringar genomförs kontrolleras bilens specifikationer, säkerhet och fordonsregler.</p>
+        </section>
+
+        <section class="section projects" id="jobs">
+            <div class="container">
+                <p class="eyebrow">WORK LOG &amp; GUIDES</p>
+                <h2>Arbeten och guider</h2>
+                <p class="intro">Välj ett enskilt arbete eller följ hela projektplanen. Planerade arbeten är inte markerade som utförda.</p>
+                <p><a href="index.html#workshop">Se gemensamma grundverktyg och säkerhetsutrustning</a></p>
+                <!-- Varje länk går direkt till en guide längre ner på sidan -->
+                <div class="tool-container">
+                    <article class="tool-card">
+                        <p class="status">PLANERAD GUIDE</p>
+                        <h3><a href="#tandstift">Byte av tändstift</a></h3>
+                        <p>Förberedelse för service av motorn. Exakt metod beror på motorkoden.</p>
+                    </article>
+                    <article class="tool-card">
+                        <p class="status">PLANERAT ARBETE</p>
+                        <h3><a href="#vaxelladsolja">Växellådsolja</a></h3>
+                        <p>Undersöka servicebehovet innan oljan byts.</p>
+                    </article>
+                    <article class="tool-card">
+                        <p class="status">PLANERAT ARBETE</p>
+                        <h3><a href="#rost-lack">Rostlagning, lack och polering</a></h3>
+                        <p>Bedöma karossens skick innan jag väljer metod.</p>
+                    </article>
+                    <article class="tool-card">
+                        <p class="status">IDÉ</p>
+                        <h3><a href="#uppgraderingar">Insug och belysning</a></h3>
+                        <p>Undersöka vilka uppgraderingar som passar bilen.</p>
+                    </article>
+                </div>
+
+                <!-- Article samlar informationen för ett enskilt arbete.
+                     När jag lägger till ett nytt arbete kan jag återanvända strukturen. -->
+                <article class="job-card" id="tandstift">
+                    <p class="status">PLANERAD GUIDE</p>
+                    <h3>Byte av tändstift</h3>
+                    <p>Förberedelse för service av motorn. Exakt metod beror på motorkoden.</p>
+                    <h4>Verktyg som behövs</h4>
+                    <p>Tändstiftshylsa, spärrskaft, förlängare och momentnyckel. Kontrollera rätt storlek.</p>
+                    <h4>Reservdelar och material</h4>
+                    <p>Tändstift enligt motorkod och tillverkarens specifikation.</p>
+                    <h4>Planerade steg</h4>
+                    <ol>
+                    <li>Kontrollera motorkod, rätt tändstift, åtkomst och åtdragningsmoment i verkstadshandboken.</li>
+                    <li>Låt motorn svalna. Dokumentera hur kåpor och tändsystem sitter innan arbetet.</li>
+                    <li>Följ den motorspecifika anvisningen för demontering, montering och kontroll. Skriv in resultatet i arbetsloggen.</li>
+                </ol>
+                    <h4>Källor och YouTube</h4>
+                    <p>Verkstadshandbok och eventuell video läggs till när motorkoden är kontrollerad.</p>
+                    <h4>Resultat</h4>
+                    <p>Datum, använda verktyg, erfarenheter och resultat fylls i efter arbetet.</p>
+                    <p><a href="#budget">Se kostnader och inköp</a> · <a href="#jobs">Till alla arbeten</a></p>
+                </article>
+
+                <article class="job-card" id="vaxelladsolja">
+                    <p class="status">PLANERAT ARBETE</p>
+                    <h3>Växellådsolja</h3>
+                    <p>Undersöka servicebehovet innan oljan byts.</p>
+                    <h4>Verktyg som behövs</h4>
+                    <p>Verktyg och uppsamlingskärl enligt växellådans serviceanvisning.</p>
+                    <h4>Reservdelar och material</h4>
+                    <p>Rätt olja och eventuella tätningar enligt växellådskod.</p>
+                    <h4>Planerade steg</h4>
+                    <ol>
+                    <li>Identifiera växellådan och kontrollera oljespecifikation och serviceförfarande.</li>
+                    <li>Planera säker åtkomst och hantering av spillolja. Använd aldrig enbart domkraft som stöd.</li>
+                    <li>Dokumentera metod, mängd, kostnad och resultat efter arbetet.</li>
+                </ol>
+                    <h4>Källor och YouTube</h4>
+                    <p>Verkstadshandbok, produktanvisning och videolänkar läggs till när metoden har valts.</p>
+                    <h4>Resultat</h4>
+                    <p>Datum, använda verktyg, erfarenheter och resultat fylls i efter arbetet.</p>
+                    <p><a href="#budget">Se kostnader och inköp</a> · <a href="#jobs">Till alla arbeten</a></p>
+                </article>
+
+                <article class="job-card" id="rost-lack">
+                    <p class="status">PLANERAT ARBETE</p>
+                    <h3>Rostlagning, lack och polering</h3>
+                    <p>Bedöma karossens skick innan jag väljer metod.</p>
+                    <h4>Verktyg som behövs</h4>
+                    <p>Inspektionslampa, bilvårdsutrustning och skydd anpassat till arbetet.</p>
+                    <h4>Reservdelar och material</h4>
+                    <p>Material väljs efter kontroll av rost och lack.</p>
+                    <h4>Planerade steg</h4>
+                    <ol>
+                    <li>Fotografera och bedöm rostens omfattning. Låt bärande rost bedömas av fackperson.</li>
+                    <li>Välj metod och material efter underlaget och produktanvisningarna.</li>
+                    <li>Dokumentera resultatet med före- och efterbilder.</li>
+                </ol>
+                    <h4>Källor och YouTube</h4>
+                    <p>Verkstadshandbok, produktanvisning och videolänkar läggs till när metoden har valts.</p>
+                    <h4>Resultat</h4>
+                    <p>Datum, använda verktyg, erfarenheter och resultat fylls i efter arbetet.</p>
+                    <p><a href="#budget">Se kostnader och inköp</a> · <a href="#jobs">Till alla arbeten</a></p>
+                </article>
+
+                <article class="job-card" id="uppgraderingar">
+                    <p class="status">IDÉ</p>
+                    <h3>Insug och belysning</h3>
+                    <p>Undersöka vilka uppgraderingar som passar bilen.</p>
+                    <h4>Verktyg som behövs</h4>
+                    <p>Grundverktyg och mätverktyg efter vald del.</p>
+                    <h4>Reservdelar och material</h4>
+                    <p>Insug och eventuella godkända belysningsdelar.</p>
+                    <h4>Planerade steg</h4>
+                    <ol>
+                    <li>Kontrollera kompatibilitet och fordonsregler.</li>
+                    <li>Jämför delar, pris och dokumentation innan köp.</li>
+                    <li>Planera montering och kontroll av funktionen.</li>
+                </ol>
+                    <h4>Källor och YouTube</h4>
+                    <p>Verkstadshandbok, produktanvisning och videolänkar läggs till när metoden har valts.</p>
+                    <h4>Resultat</h4>
+                    <p>Datum, använda verktyg, erfarenheter och resultat fylls i efter arbetet.</p>
+                    <p><a href="#budget">Se kostnader och inköp</a> · <a href="#jobs">Till alla arbeten</a></p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Tabellen skiljer planerad budget från verkliga utgifter -->
+        <section class="section container" id="budget">
+            <p class="eyebrow">PARTS &amp; COSTS</p>
+            <h2>Kostnader och inköp</h2>
+            <p class="intro">Här samlar jag delar, inköpsställen och kostnader i kronor. Uppgifterna fylls i när jag har jämfört priser eller gjort inköp.</p>
+            <div class="table-container" tabindex="0" role="region" aria-label="Kostnadstabell, kan rullas i sidled">
+                <table class="cost-table">
+                    <caption>Planerade inköp och verkliga kostnader</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Del eller arbete</th>
+                            <th scope="col">Butik / länk</th>
+                            <th scope="col">Planerat pris</th>
+                            <th scope="col">Betalat</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row"><a href="#tandstift">Byte av tändstift</a></th><td>Ej valt</td><td>Ej bestämt</td><td>Ej dokumenterat</td></tr>
+                        <tr><th scope="row"><a href="#vaxelladsolja">Växellådsolja</a></th><td>Ej valt</td><td>Ej bestämt</td><td>Ej dokumenterat</td></tr>
+                        <tr><th scope="row"><a href="#rost-lack">Rostlagning, lack och polering</a></th><td>Ej valt</td><td>Ej bestämt</td><td>Ej dokumenterat</td></tr>
+                        <tr><th scope="row"><a href="#uppgraderingar">Insug och belysning</a></th><td>Ej valt</td><td>Ej bestämt</td><td>Ej dokumenterat</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr><th scope="row" colspan="2">Totalt</th><td>Ej bestämt</td><td>Ej dokumenterat</td></tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <section class="section projects" id="log">
+            <div class="container">
+                <p class="eyebrow">PROJECT JOURNAL</p>
+                <h2>Arbetslogg</h2>
+                <p>Här dokumenterar jag det som faktiskt har genomförts. Inga arbeten är registrerade i denna logg ännu.</p>
+                <!-- Mallen kopieras när ett arbete har genomförts -->
+                <article class="tool-card">
+                    <h3>Mall för en arbetsanteckning</h3>
+                    <ul>
+                        <li>Datum, mätarställning och utfört arbete</li>
+                        <li>Verktyg och reservdelar som användes</li>
+                        <li>Inköpsställe, kostnad och referens till guiden</li>
+                        <li>Problem, lösning och kontroll av resultatet</li>
+                        <li>Egna före- och efterbilder när det finns</li>
+                    </ul>
+                </article>
+                <p class="note">Privata kvitton, registreringsnummer och andra personuppgifter ska inte publiceras här.</p>
+                <a class="button" href="index.html#projects">Tillbaka till alla bilprojekt</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="Garage Journal – startsida" width="190" height="54">
+            </a>
+            <p>Garage Journal · Webbutveckling 1</p>
+            <a href="#home">Till toppen ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

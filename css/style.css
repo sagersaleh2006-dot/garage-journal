@@ -608,3 +608,102 @@ a:focus-visible, button:focus-visible {
     }
 
 }
+
+
+/* PROJEKTSIDOR OCH GUIDER
+   Samma färger och kort används som på startsidan.
+   Flexbox gör att projektknapparna hamnar längst ner i korten. */
+
+.project-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.project-info .button {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+.project-info ul {
+    margin-bottom: 20px;
+}
+
+/* Länkar i guider och projektplaner använder den gula accentfärgen */
+
+main a:not(.button) {
+    color: #F3C545;
+}
+
+main a:not(.button):hover {
+    color: #FFE184;
+}
+
+/* Flex-wrap gör att projektsidans meny får plats på små skärmar */
+
+.project-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #41474D;
+}
+
+/* Varje arbete får ett eget kort med samma stil som verktygskorten */
+
+.job-card {
+    margin-top: 24px;
+    padding: 20px;
+    background-color: #292F35;
+    border-top: 3px solid #F3C545;
+    overflow-wrap: anywhere;
+}
+
+.job-card h4 {
+    margin: 20px 0 8px;
+}
+
+.job-card ol {
+    padding-left: 24px;
+}
+
+/* KOSTNADSTABELL
+   Border-collapse slår ihop cellernas kanter.
+   Overflow-x gör att tabellen kan rullas på en liten skärm. */
+
+.table-container {
+    overflow-x: auto;
+}
+
+.cost-table {
+    width: 100%;
+    min-width: 520px;
+    border-collapse: collapse;
+    background-color: #292F35;
+}
+
+.cost-table caption {
+    text-align: left;
+    color: #B5BBC0;
+    padding-bottom: 10px;
+}
+
+.cost-table th, .cost-table td {
+    border: 1px solid #41474D;
+    padding: 12px;
+    text-align: left;
+}
+
+.cost-table thead, .cost-table tfoot {
+    background-color: #20252B;
+}
+
+.cost-table thead th {
+    color: #F3C545;
+}
+
+.table-container:focus-visible {
+    outline: 3px solid #F3C545;
+    outline-offset: 3px;
+}

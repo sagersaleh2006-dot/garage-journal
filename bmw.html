@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projektplan, verktyg, kostnader och guider för BMW E90 320i.">
+    <title>BMW E90 320i – Garage Journal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Hoppa till innehållet</a>
+
+    <!-- Samma header och meny som på startsidan -->
+    <header class="header" id="home">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="Garage Journal – startsida" width="190" height="54">
+            </a>
+            <nav class="menu" aria-label="Huvudmeny">
+                <a href="index.html">Hem</a>
+                <a href="index.html#projects">Bilprojekt</a>
+                <a href="index.html#workshop">Verkstad</a>
+                <a href="index.html#guides">Guider</a>
+                <a href="index.html#roadmap">Projektplan</a>
+                <a href="index.html#about">Om sidan</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Hero använder samma Grid och färger som startsidan -->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <p class="eyebrow">02 FAMILJEPROJEKT</p>
+                    <h1>BMW E90 320i</h1>
+                    <p class="spec">2006 · Silver · Pappas bil</p>
+                    <p>Målet är att ta hand om bilen och ge den ett sportigare utseende med detaljer som passar bilens ursprungliga design. Ändringar planeras tillsammans med bilägaren.</p>
+                    <a class="button" href="#plan">Visa hela projektplanen</a>
+                </div>
+                <figure class="hero-image">
+                    <img src="images/bmw.webp" alt="Silverfärgad BMW E90 320i" width="1200" height="576">
+                    <figcaption>BMW E90 320i – projektöversikt</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Länkarna gör det enkelt att hitta en viss del av projektet -->
+        <nav class="container project-nav" aria-label="Projektsidans innehåll">
+            <a href="index.html#projects">Alla bilprojekt</a>
+            <a href="#plan">Byggplan</a>
+            <a href="#jobs">Arbeten och guider</a>
+            <a href="#budget">Kostnader och inköp</a>
+            <a href="#log">Arbetslogg</a>
+        </nav>
+
+        <section class="section container" id="plan">
+            <p class="eyebrow">PROJECT ROADMAP</p>
+            <h2>Projektet från början till slut</h2>
+            <h3>Utgångsläge</h3>
+            <p>Kontrollera bilens skick, servicehistorik, motorkod och utrustning. Dokumentera utgångsläget och kom överens med bilägaren om budget och ändringar.</p>
+            <p class="intro">Planerad ordning. Stegen kan ändras när jag lär mig mer om bilen.</p>
+            <!-- Ol visar arbetsstegen i den ordning jag planerar att genomföra dem -->
+            <ol class="roadmap-container">
+                <li><h3>Utgångsläge</h3><p>Kontrollera servicebehov, kaross, hjul och befintlig utrustning.</p></li>
+                <li><h3>Service</h3><p>Dokumentera enkla underhållsarbeten, till exempel kupéfilter.</p></li>
+                <li><h3>Styling</h3><p>Planera frontläpp, bakläpp, spoiler och M-inspirerade detaljer.</p></li>
+                <li><h3>Hjul och detaljer</h3><p>Undersök fälgar, däck och kolfiberdetaljer som passar bilen.</p></li>
+                <li><h3>Slutkontroll</h3><p>Kontrollera passform, funktion, regler och kostnader tillsammans med bilägaren.</p></li>
+            </ol>
+            <p class="note">Innan ändringar genomförs kontrolleras bilens specifikationer, säkerhet och fordonsregler.</p>
+        </section>
+
+        <section class="section projects" id="jobs">
+            <div class="container">
+                <p class="eyebrow">WORK LOG &amp; GUIDES</p>
+                <h2>Arbeten och guider</h2>
+                <p class="intro">Välj ett enskilt arbete eller följ hela projektplanen. Planerade arbeten är inte markerade som utförda.</p>
+                <p><a href="index.html#workshop">Se gemensamma grundverktyg och säkerhetsutrustning</a></p>
+                <!-- Varje länk går direkt till en guide längre ner på sidan -->
+                <div class="tool-container">
+                    <article class="tool-card">
+                        <p class="status">GUIDE – EJ TESTAD PÅ BILEN</p>
+                        <h3><a href="#kupefilter">Hitta och byta kupéfiltret</a></h3>
+                        <p>På BMW E90 sitter kupéfiltret under motorhuven, längst bak i motorrummet vid vindrutans nederkant. Det ligger i ett avlångt filterhus.</p>
+                    </article>
+                    <article class="tool-card">
+                        <p class="status">PLANERAT ARBETE</p>
+                        <h3><a href="#styling">Frontläpp, bakläpp och spoiler</a></h3>
+                        <p>Planera ett sportigare utseende utan att försämra säkerhet eller funktion.</p>
+                    </article>
+                    <article class="tool-card">
+                        <p class="status">PLANERAT ARBETE</p>
+                        <h3><a href="#hjul">Fälgar och däck</a></h3>
+                        <p>Undersöka hjul som passar bilens design och tekniska krav.</p>
+                    </article>
+                    <article class="tool-card">
+                        <p class="status">IDÉ</p>
+                        <h3><a href="#kolfiber">Kolfiberdetaljer</a></h3>
+                        <p>Undersöka mindre stylingdetaljer som passar bilen.</p>
+                    </article>
+                </div>
+
+                <!-- Article samlar informationen för ett enskilt arbete.
+                     När jag lägger till ett nytt arbete kan jag återanvända strukturen. -->
+                <article class="job-card" id="kupefilter">
+                    <p class="status">GUIDE – EJ TESTAD PÅ BILEN</p>
+                    <h3>Hitta och byta kupéfiltret</h3>
+                    <p>På BMW E90 sitter kupéfiltret under motorhuven, längst bak i motorrummet vid vindrutans nederkant. Det ligger i ett avlångt filterhus.</p>
+                    <h4>Verktyg som behövs</h4>
+                    <p>Spärrskaft eller hylsmejsel, vanligtvis 8 mm hylsa (kontrollera skruvarna), mjuk borste och trasa.</p>
+                    <h4>Reservdelar och material</h4>
+                    <p>Ett kupéfilter som passar bilens exakta modell och tillverkningsdatum.</p>
+                    <h4>Steg för steg</h4>
+                    <ol>
+                    <li>Parkera bilen, stäng av motorn och låt den svalna. Öppna motorhuven.</li>
+                    <li>Leta upp det avlånga filterhuset nära vindrutan. Lossa dess fästskruvar och lyft försiktigt upp överdelen.</li>
+                    <li>Om du bara vill komma åt filtret har du nu nått det. Vid byte: lossa clipsen och ta ur det gamla filtret.</li>
+                    <li>Ta bort löst skräp och montera rätt nytt filter enligt markeringarna och filtertillverkarens anvisning.</li>
+                    <li>Sätt tillbaka filterhuset så att det sitter tätt, fäst skruvarna och kontrollera ventilationen.</li>
+                </ol>
+                    <h4>Källor och YouTube</h4>
+                    <p><a href="https://filtron.eu/content/dam/filtron/product-related-assets/manuals/K1169_K1169A.pdf">FILTRON – monteringsanvisning för BMW E90/E91</a> och <a href="https://www.youtube.com/watch?v=07sADvod9eY">4DIYers – kupéfilter på BMW E90 (YouTube)</a>. Videon visar en E90 335d, så kontrollera utförandet på min 320i. Referenser för planeringen, inte videor jag har använt vid ett utfört arbete.</p>
+                    <h4>Resultat</h4>
+                    <p>Datum, använda verktyg, erfarenheter och resultat fylls i efter arbetet.</p>
+                    <p><a href="#budget">Se kostnader och inköp</a> · <a href="#jobs">Till alla arbeten</a></p>
+                </article>
+
+                <article class="job-card" id="styling">
+                    <p class="status">PLANERAT ARBETE</p>
+                    <h3>Frontläpp, bakläpp och spoiler</h3>
+                    <p>Planera ett sportigare utseende utan att försämra säkerhet eller funktion.</p>
+                    <h4>Verktyg som behövs</h4>
+                    <p>Mätverktyg, grundverktyg och monteringsutrustning enligt vald del.</p>
+                    <h4>Reservdelar och material</h4>
+                    <p>Frontläpp, bakläpp, spoiler och eventuellt M-inspirerat stylingpaket.</p>
+                    <h4>Planerade steg</h4>
+                    <ol>
+                    <li>Kontrollera vilken stötfångare och karossvariant bilen har.</li>
+                    <li>Jämför passform, monteringsmetod, pris och regler.</li>
+                    <li>Planera monteringen med bilägaren och dokumentera resultatet.</li>
+                </ol>
+                    <h4>Källor och YouTube</h4>
+                    <p>Verkstadshandbok, produktanvisning och videolänkar läggs till när metoden har valts.</p>
+                    <h4>Resultat</h4>
+                    <p>Datum, använda verktyg, erfarenheter och resultat fylls i efter arbetet.</p>
+                    <p><a href="#budget">Se kostnader och inköp</a> · <a href="#jobs">Till alla arbeten</a></p>
+                </article>
+
+                <article class="job-card" id="hjul">
+                    <p class="status">PLANERAT ARBETE</p>
+                    <h3>Fälgar och däck</h3>
+                    <p>Undersöka hjul som passar bilens design och tekniska krav.</p>
+                    <h4>Verktyg som behövs</h4>
+                    <p>Mätverktyg och momentnyckel vid arbete enligt bilens anvisningar.</p>
+                    <h4>Reservdelar och material</h4>
+                    <p>Fälgar och däck väljs efter kontroll av dimensioner och belastningskrav.</p>
+                    <h4>Planerade steg</h4>
+                    <ol>
+                    <li>Kontrollera tillåtna dimensioner, bultmönster, inpressning och belastningskrav.</li>
+                    <li>Jämför alternativ och budget, kontrollera frigång och fordonsregler.</li>
+                    <li>Dokumentera valda dimensioner och låt hjulens passform kontrolleras.</li>
+                </ol>
+                    <h4>Källor och YouTube</h4>
+                    <p>Verkstadshandbok, produktanvisning och videolänkar läggs till när metoden har valts.</p>
+                    <h4>Resultat</h4>
+                    <p>Datum, använda verktyg, erfarenheter och resultat fylls i efter arbetet.</p>
+                    <p><a href="#budget">Se kostnader och inköp</a> · <a href="#jobs">Till alla arbeten</a></p>
+                </article>
+
+                <article class="job-card" id="kolfiber">
+                    <p class="status">IDÉ</p>
+                    <h3>Kolfiberdetaljer</h3>
+                    <p>Undersöka mindre stylingdetaljer som passar bilen.</p>
+                    <h4>Verktyg som behövs</h4>
+                    <p>Grundverktyg enligt monteringsanvisningen.</p>
+                    <h4>Reservdelar och material</h4>
+                    <p>Detaljer väljs efter passform, kvalitet och budget.</p>
+                    <h4>Planerade steg</h4>
+                    <ol>
+                    <li>Välj vilka delar som ska ändras.</li>
+                    <li>Jämför material, monteringsmetod och kostnad.</li>
+                    <li>Dokumentera valet och resultatet.</li>
+                </ol>
+                    <h4>Källor och YouTube</h4>
+                    <p>Verkstadshandbok, produktanvisning och videolänkar läggs till när metoden har valts.</p>
+                    <h4>Resultat</h4>
+                    <p>Datum, använda verktyg, erfarenheter och resultat fylls i efter arbetet.</p>
+                    <p><a href="#budget">Se kostnader och inköp</a> · <a href="#jobs">Till alla arbeten</a></p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Tabellen skiljer planerad budget från verkliga utgifter -->
+        <section class="section container" id="budget">
+            <p class="eyebrow">PARTS &amp; COSTS</p>
+            <h2>Kostnader och inköp</h2>
+            <p class="intro">Här samlar jag delar, inköpsställen och kostnader i kronor. Uppgifterna fylls i när jag har jämfört priser eller gjort inköp.</p>
+            <div class="table-container" tabindex="0" role="region" aria-label="Kostnadstabell, kan rullas i sidled">
+                <table class="cost-table">
+                    <caption>Planerade inköp och verkliga kostnader</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Del eller arbete</th>
+                            <th scope="col">Butik / länk</th>
+                            <th scope="col">Planerat pris</th>
+                            <th scope="col">Betalat</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row"><a href="#kupefilter">Hitta och byta kupéfiltret</a></th><td>Ej valt</td><td>Ej bestämt</td><td>Ej dokumenterat</td></tr>
+                        <tr><th scope="row"><a href="#styling">Frontläpp, bakläpp och spoiler</a></th><td>Ej valt</td><td>Ej bestämt</td><td>Ej dokumenterat</td></tr>
+                        <tr><th scope="row"><a href="#hjul">Fälgar och däck</a></th><td>Ej valt</td><td>Ej bestämt</td><td>Ej dokumenterat</td></tr>
+                        <tr><th scope="row"><a href="#kolfiber">Kolfiberdetaljer</a></th><td>Ej valt</td><td>Ej bestämt</td><td>Ej dokumenterat</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr><th scope="row" colspan="2">Totalt</th><td>Ej bestämt</td><td>Ej dokumenterat</td></tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <section class="section projects" id="log">
+            <div class="container">
+                <p class="eyebrow">PROJECT JOURNAL</p>
+                <h2>Arbetslogg</h2>
+                <p>Här dokumenterar jag det som faktiskt har genomförts. Inga arbeten är registrerade i denna logg ännu.</p>
+                <!-- Mallen kopieras när ett arbete har genomförts -->
+                <article class="tool-card">
+                    <h3>Mall för en arbetsanteckning</h3>
+                    <ul>
+                        <li>Datum, mätarställning och utfört arbete</li>
+                        <li>Verktyg och reservdelar som användes</li>
+                        <li>Inköpsställe, kostnad och referens till guiden</li>
+                        <li>Problem, lösning och kontroll av resultatet</li>
+                        <li>Egna före- och efterbilder när det finns</li>
+                    </ul>
+                </article>
+                <p class="note">Privata kvitton, registreringsnummer och andra personuppgifter ska inte publiceras här.</p>
+                <a class="button" href="index.html#projects">Tillbaka till alla bilprojekt</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="Garage Journal – startsida" width="190" height="54">
+            </a>
+            <p>Garage Journal · Webbutveckling 1</p>
+            <a href="#home">Till toppen ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

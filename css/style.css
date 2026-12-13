@@ -1,0 +1,610 @@
+
+/* BOXMODELLEN
+   Border-box gör att padding och border
+   räknas in i elementets totala bredd och höjd
+   Det gör storleksberäkningen enklare */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* BODY
+   Body innehåller hela sidans innehåll
+   Margin 0 tar bort webbläsarens standardmarginal
+   Background-color bestämmer sidans bakgrundsfärg
+   Line-height bestämmer avståndet mellan textraderna */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #15181C;
+    color: #F5F5F5;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* CONTAINER
+   Max-width begränsar innehållets bredd
+   Margin auto centrerar containern
+   Padding skapar avstånd mellan innehållet och kanterna */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+
+/* RUBRIKER
+   Line-height bestämmer avståndet mellan rubrikernas rader */
+
+h1, h2, h3, h4 {
+    line-height: 1.2;
+}
+
+
+/* HUVUDRUBRIK
+   Clamp gör rubrikens storlek responsiv
+   36px är minsta storleken och 64px är största
+   Margin bestämmer avståndet under rubriken */
+
+h1 {
+    font-size: clamp(36px, 5vw, 64px);
+    margin: 0 0 20px;
+}
+
+
+/* UNDERRUBRIKER
+   Clamp anpassar rubrikens storlek efter skärmens bredd */
+
+h2 {
+    font-size: clamp(28px, 3vw, 38px);
+    margin: 0 0 20px;
+}
+
+h3 {
+    font-size: 22px;
+    margin: 0 0 10px;
+}
+
+
+/* Margin skapar avstånd under texten */
+
+p {
+    margin: 0 0 15px;
+}
+
+
+/* BILDER
+   Max-width gör att bilden inte blir större än sin container
+   Height auto behåller bildens proportioner
+   Display block tar bort extra utrymme under bilden */
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* HEADER
+   Header innehåller sidans logotyp och meny
+   Border-bottom skapar en linje under menyn */
+
+.header {
+    background-color: #15181C;
+    border-bottom: 1px solid #41474D;
+}
+
+
+/* HEADER CONTAINER
+   Flexbox placerar logotypen och menyn på samma rad
+   Space-between fördelar dem åt varsitt håll
+   Align-items center centrerar innehållet vertikalt
+   Max-width begränsar innehållets bredd
+   Margin auto centrerar containern */
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+
+/* LOGOTYP
+   Width bestämmer bildens bredd
+   Height auto behåller bildens proportioner */
+
+.logo img {
+    width: 170px;
+    height: auto;
+}
+
+
+/* MENY
+   Flexbox placerar länkarna bredvid varandra
+   Flex-wrap gör att länkarna kan hamna på en ny rad
+   Gap bestämmer avståndet mellan länkarna */
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 24px;
+}
+
+.menu a, .footer a {
+    color: #F5F5F5;
+    text-decoration: none;
+}
+
+
+/* Hover ändrar länkens färg när muspekaren
+   placeras över den */
+
+.menu a:hover, .footer a:hover {
+    color: #F3C545;
+}
+
+
+/* INTRODUKTION
+   Background-color ger sektionen en mörkgrå bakgrund
+   Padding skapar avstånd runt innehållet */
+
+.hero {
+    background-color: #20252B;
+    padding: 70px 0;
+}
+
+
+/* HERO CONTAINER
+   Grid delar upp texten och bilden i två lika stora kolumner
+   1fr gör att kolumnerna delar lika på utrymmet
+   Gap bestämmer avståndet mellan kolumnerna
+   Align-items center centrerar innehållet vertikalt */
+
+.hero-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+
+    align-items: center;
+}
+
+
+/* BESKRIVANDE TEXT
+   Color bestämmer textens färg
+   Samma färg används på flera delar av sidan */
+
+.hero-text p:not(.eyebrow), .intro, .note {
+    color: #B5BBC0;
+}
+
+
+/* MINDRE RUBRIKER OCH PROJEKTSTATUS
+   Color ger texten en gul färg
+   Font-weight bold gör texten fet
+   Letter-spacing bestämmer avståndet mellan bokstäverna */
+
+.eyebrow, .status {
+    color: #F3C545;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+/* INTRODUKTIONSBILD
+   Margin 0 tar bort standardmarginalen från figure */
+
+.hero-image {
+    margin: 0;
+}
+
+
+/* Width 100% gör att bilden fyller kolumnens bredd
+   Border skapar en tunn linje runt bilden */
+
+.hero-image img {
+    width: 100%;
+    border: 1px solid #41474D;
+}
+
+
+/* BILDTEXT
+   Font-size bestämmer textens storlek
+   Margin-top skapar avstånd mellan bilden och texten */
+
+.hero-image figcaption {
+    color: #B5BBC0;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+
+/* KNAPP
+   Display inline-block gör att länken kan få padding
+   Padding bestämmer utrymmet inuti knappen
+   Background-color bestämmer knappens bakgrundsfärg
+   Text-decoration none tar bort understrykningen */
+
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    margin-top: 10px;
+
+    background-color: #F3C545;
+    color: #15181C;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* Hover ändrar knappens bakgrundsfärg
+   när muspekaren placeras över den */
+
+.button:hover {
+    background-color: #FFE184;
+}
+
+
+/* SEKTIONER
+   Padding skapar avstånd mellan sidans olika delar */
+
+.section {
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+
+/* Ger projektsektionen och projektplanen samma bakgrundsfärg */
+
+.projects {
+    background-color: #20252B;
+}
+
+
+/* BILDSPEL
+   Background-color bestämmer bakgrundsfärgen
+   för varje del av bildspelet */
+
+.splide__slide {
+    background-color: #292F35;
+}
+
+
+/* BILDSPELETS BILDER
+   Width 100% gör att bilden fyller bildspelets bredd
+   Aspect-ratio gör att bilderna får samma proportioner
+   Object-fit cover fyller bildområdet och beskär bilden
+   vid behov utan att förvränga den */
+
+.splide__slide img {
+    width: 100%;
+    aspect-ratio: 16 / 8;
+    object-fit: cover;
+}
+
+
+/* BILDSPELETS INFORMATION
+   Padding skapar utrymme runt texten */
+
+.slide-text {
+    padding: 18px 22px;
+}
+
+
+/* Color ändrar länkens färg till gul */
+
+.slide-text a {
+    color: #F3C545;
+}
+
+
+/* BILDINDIKATORER
+   Position static placerar prickarna i det vanliga sidflödet
+   Margin-top skapar avstånd mellan bildspelet och prickarna
+   Padding 0 tar bort utrymmet runt prickarna */
+
+.splide__pagination {
+    position: static;
+    margin-top: 12px;
+    padding: 0;
+}
+
+
+/* Ändrar färgen på pricken som representerar den aktiva bilden */
+
+.splide__pagination__page.is-active {
+    background-color: #F3C545;
+}
+
+
+/* Gör bildspelet synligt även om Splide inte laddas */
+
+.splide:not(.is-initialized) {
+    visibility: visible;
+}
+
+
+/* Display block placerar bilderna under varandra
+   om bildspelet inte har startats */
+
+.splide:not(.is-initialized) .splide__list {
+    display: block;
+    padding: 0;
+    list-style: none;
+}
+
+
+/* PROJEKTGALLERI
+   Grid delar upp bilprojekten i tre lika stora kolumner
+   Repeat gör att jag slipper skriva samma värde tre gånger
+   Minmax 0, 1fr gör att kolumnerna kan anpassas efter utrymmet
+   Gap bestämmer avståndet mellan projektkorten */
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+
+/* PROJEKTKORT
+   Background-color bestämmer kortets bakgrundsfärg
+   Border skapar en linje runt kortet
+   Flexbox med column placerar innehållet under varandra */
+
+.project-card {
+    background-color: #292F35;
+    border: 1px solid #41474D;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* PROJEKTBILDER
+   Width 100% gör att bilden fyller kortets bredd
+   Aspect-ratio ger bilderna samma proportioner
+   Object-fit cover fyller bildområdet utan att förvränga bilden */
+
+.project-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+
+/* PROJEKTINFORMATION
+   Padding skapar utrymme runt innehållet */
+
+.project-info {
+    padding: 20px;
+}
+
+
+/* BILINFORMATION
+   Color bestämmer textfärgen
+   Font-size bestämmer textens storlek */
+
+.spec {
+    color: #B5BBC0;
+    font-size: 14px;
+}
+
+
+/* Margin bestämmer avståndet runt underrubriken */
+
+.project-info h4 {
+    margin: 22px 0 8px;
+}
+
+
+/* LISTOR
+   Margin 0 tar bort standardmarginalen
+   Padding-left skapar utrymme för punkterna i listan */
+
+.project-info ul, .tool-card ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+
+/* Marker ändrar färgen på punkterna
+   och siffrorna i listorna */
+
+li::marker {
+    color: #F3C545;
+}
+
+
+/* EXTRA INFORMATION
+   Font-size gör texten något mindre
+   Margin-top skapar avstånd ovanför texten */
+
+.note {
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+
+/* VERKTYGSGALLERI OCH PROJEKTPLAN
+   Grid delar upp innehållet i fyra lika stora kolumner
+   1fr gör att kolumnerna delar lika på utrymmet
+   Gap bestämmer avståndet mellan korten */
+
+.tool-container, .roadmap-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* VERKTYGSKORT OCH PROJEKTPLAN
+   Padding skapar utrymme runt innehållet
+   Background-color ger korten en mörkgrå bakgrund
+   Border-top skapar en gul linje över varje kort */
+
+.tool-card, .roadmap-container li {
+    padding: 18px;
+    background-color: #292F35;
+    border-top: 3px solid #F3C545;
+}
+
+
+/* Padding-left skapar utrymme för listans siffror */
+
+.roadmap-container {
+    padding-left: 24px;
+}
+
+
+/* Margin 0 tar bort standardmarginalen från texten */
+
+.roadmap-container p {
+    margin: 0;
+    color: #B5BBC0;
+}
+
+
+/* FOOTER
+   Footer är sidans nedersta del
+   Padding bestämmer avståndet runt innehållet
+   Border-top skapar en linje ovanför sidfoten */
+
+.footer {
+    background-color: #101316;
+    padding: 25px 0;
+    border-top: 1px solid #41474D;
+}
+
+
+/* FOOTER CONTAINER
+   Flexbox placerar sidfotens tre delar på samma rad
+   Space-between fördelar innehållet över hela raden
+   Align-items center centrerar innehållet vertikalt
+   Flex-wrap gör att innehållet kan hamna på en ny rad */
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+/* FOOTER TEXT
+   Margin 0 tar bort standardmarginalen
+   Color bestämmer textens färg */
+
+.footer-container p {
+    margin: 0;
+    color: #B5BBC0;
+}
+
+
+/* TANGENTBORDSNAVIGERING
+   Focus-visible visar vilket element som är markerat
+   när besökaren navigerar med tangentbordet
+   Outline skapar en gul linje runt elementet
+   Outline-offset skapar avstånd mellan linjen och elementet */
+
+a:focus-visible, button:focus-visible {
+    outline: 3px solid #F3C545;
+    outline-offset: 3px;
+}
+
+
+/* HOPPA TILL INNEHÅLLET
+   Position absolute gör att länken kan placeras fritt
+   Top -100px gör att länken placeras utanför skärmen
+   Z-index gör att länken kan visas framför annat innehåll */
+
+.skip-link {
+    position: absolute;
+    left: 10px;
+    top: -100px;
+
+    padding: 10px;
+    background-color: #F3C545;
+    color: #15181C;
+    z-index: 10;
+}
+
+
+/* Visar länken när den markeras med tangentbordet */
+
+.skip-link:focus {
+    top: 10px;
+}
+
+
+/* RESPONSIV DESIGN
+   Media query används för att ändra CSS-regler
+   när skärmen är 900px bred eller mindre */
+
+@media (max-width: 900px) {
+
+    /* Ändrar projektgalleriet, verktygsgalleriet
+       och projektplanen till två kolumner */
+    .project-container, .tool-container, .roadmap-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* MOBILANPASSNING
+   Denna media query aktiveras vid skärmar
+   som är 640px breda eller mindre */
+
+@media (max-width: 640px) {
+
+    /* Flex-direction column placerar innehållet
+       i header och footer under varandra */
+    .header-container, .footer-container {
+        flex-direction: column;
+    }
+
+    /* Minskar avståndet mellan innehållet och skärmens kanter */
+    .container, .header-container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    /* Minskar avståndet runt introduktionen */
+    .hero {
+        padding: 40px 0;
+    }
+
+    /* Ändrar gallerierna till en kolumn
+       Innehållet staplas då under varandra */
+    .hero-container,
+    .project-container,
+    .tool-container,
+    .roadmap-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Minskar avståndet mellan sidans sektioner */
+    .section {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    /* Ändrar bildspelets proportioner på mindre skärmar */
+    .splide__slide img {
+        aspect-ratio: 16 / 10;
+    }
+
+}

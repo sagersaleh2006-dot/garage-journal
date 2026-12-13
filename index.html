@@ -1,0 +1,476 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Gör att sidan anpassas efter skärmens bredd -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Garage Journal, en personlig portfolio med bilprojekt, verktyg och framtida byggen">
+
+    <title>Garage Journal</title>
+
+    <!-- Kopplar HTML-filen till Splides CSS-fil -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+
+    <!-- Kopplar HTML-filen till min egen CSS-fil -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Länken gör att besökaren kan hoppa över menyn
+         och komma direkt till huvudinnehållet -->
+    <a class="skip-link" href="#main">Hoppa till innehållet</a>
+
+
+    <!-- Header innehåller sidans översta del -->
+    <header class="header" id="home">
+
+        <!-- Div grupperar logotypen och menyn så att
+             jag kan placera dem tillsammans med CSS -->
+        <div class="header-container">
+
+            <!-- A gör logotypen klickbar och länkar till startsidan -->
+            <a href="#home" class="logo">
+
+                <!-- Img visar logotypen
+                     Alt beskriver bilden för skärmläsare -->
+                <img src="images/logo.svg"
+                     alt="Garage Journal – startsida"
+                     width="190"
+                     height="54">
+
+            </a>
+
+            <!-- Nav används för att samla navigeringslänkarna -->
+            <nav class="menu" aria-label="Huvudmeny">
+
+                <!-- A används för att länka till olika delar av sidan -->
+                <a href="#home">Hem</a>
+                <a href="#projects">Bilprojekt</a>
+                <a href="#workshop">Verkstad</a>
+                <a href="#roadmap">Projektplan</a>
+                <a href="#about">Om sidan</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main innehåller sidans huvudsakliga innehåll -->
+    <main id="main">
+
+        <!-- Section innehåller en introduktion till webbplatsen -->
+        <section class="hero">
+
+            <!-- Div grupperar texten och bilden så att
+                 jag kan placera dem bredvid varandra med Grid -->
+            <div class="container hero-container">
+
+                <div class="hero-text">
+
+                    <p class="eyebrow">PERSONLIGA BILPROJEKT</p>
+
+                    <!-- H1 används för sidans huvudrubrik -->
+                    <h1>Mitt digitala garage</h1>
+
+                    <!-- P används för att beskriva webbplatsens innehåll -->
+                    <p>
+                        Från första skruven till framtida byggen.
+                        Här samlar jag mina bilprojekt, verktyg och idéer
+                        för att följa utvecklingen steg för steg.
+                    </p>
+
+                    <!-- Länken leder till bilprojekten
+                         CSS används för att få den att se ut som en knapp -->
+                    <a class="button" href="#projects">
+                        Utforska projekten
+                    </a>
+
+                </div>
+
+                <!-- Figure grupperar bilden och dess bildtext -->
+                <figure class="hero-image">
+
+                    <img src="images/audi.webp"
+                         alt="Illustration av en gul tredörrarsbil"
+                         width="1200"
+                         height="750">
+
+                    <!-- Figcaption beskriver bilden -->
+                    <figcaption>
+                        Audi A3 8L 1.8T – mitt huvudprojekt
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+        </section>
+
+
+        <!-- Section innehåller bildspelet med de tre bilprojekten
+             Aria-labelledby kopplar sektionen till dess rubrik -->
+        <section class="section container"
+                 aria-labelledby="slider-title">
+
+            <p class="eyebrow">UTVALDA PROJEKT</p>
+
+            <h2 id="slider-title">Projekt i fokus</h2>
+
+            <!-- Splide används för att skapa bildspelet
+                 Klasserna följer strukturen från Splides dokumentation -->
+            <div class="splide" aria-labelledby="slider-title">
+
+                <!-- Track innehåller listan med bilderna -->
+                <div class="splide__track">
+
+                    <!-- Ul grupperar alla bilder i bildspelet -->
+                    <ul class="splide__list">
+
+                        <!-- Li används för varje enskild bild i bildspelet -->
+                        <li class="splide__slide">
+
+                            <img src="images/audi.webp"
+                                 alt="Illustration av Audi-projektet"
+                                 width="1200"
+                                 height="750">
+
+                            <!-- Div grupperar bilens namn och länken -->
+                            <div class="slide-text">
+
+                                <h3>Audi A3 8L 1.8T</h3>
+
+                                <a href="#audi">Visa projektet</a>
+
+                            </div>
+
+                        </li>
+
+
+                        <!-- Andra bilden använder samma struktur
+                             men med en annan bilbild och text -->
+                        <li class="splide__slide">
+
+                            <img src="images/bmw.webp"
+                                 alt="Illustration av BMW-projektet"
+                                 width="1200"
+                                 height="750"
+                                 loading="lazy">
+
+                            <div class="slide-text">
+
+                                <h3>BMW E90 320i</h3>
+
+                                <a href="#bmw">Visa projektet</a>
+
+                            </div>
+
+                        </li>
+
+
+                        <!-- Tredje bilden visar mitt framtida Caddy-projekt -->
+                        <li class="splide__slide">
+
+                            <img src="images/caddy.webp"
+                                 alt="Illustration av Caddy-konceptet"
+                                 width="1200"
+                                 height="750"
+                                 loading="lazy">
+
+                            <div class="slide-text">
+
+                                <h3>VW Caddy Pickup</h3>
+
+                                <a href="#caddy">Visa projektet</a>
+
+                            </div>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+       
+<!-- Section grupperar de tre bilprojekten
+     ID gör att menylänken kan hoppa direkt till sektionen -->
+
+<section class="section projects" id="projects">
+
+    <div class="container">
+
+        <p class="eyebrow">GARAGETS PROJEKT</p>
+
+        <h2>Mina bilprojekt</h2>
+
+        <p class="intro">
+            Tre olika fordon med olika mål och framtida planer
+        </p>
+
+        <!-- Div grupperar de tre projektkorten så att
+             jag kan placera dem bredvid varandra med Grid -->
+
+        <div class="project-container">
+
+            <!-- Article innehåller det första bilprojektet -->
+
+            <article class="project-card" id="audi">
+
+                <!-- Img visar bilen
+                     Alt beskriver bilden för skärmläsare -->
+
+                <img src="images/audi.webp"
+                     alt="Gul Audi A3 8L med tre dörrar"
+                     class="project-image"
+                     width="1200"
+                     height="900"
+                     loading="lazy">
+
+                <!-- Div grupperar bilens information -->
+
+                <div class="project-info">
+
+                    <p class="status">01 HUVUDPROJEKT</p>
+
+                    <h3>Audi A3 8L 1.8T</h3>
+
+                    <p class="spec">1997 · Gul · 3 dörrar</p>
+
+                    <p>
+                        Min egen bil som jag vill ta hand om och förbättra.
+                        Jag börjar med underhåll innan jag går vidare
+                        till utseende och andra uppgraderingar.
+                    </p>
+
+                    <h4>Arbeten att dokumentera och planera</h4>
+
+                    <!-- Ul och li skapar en lista över planerade arbeten -->
+
+                    <ul>
+                        <li>Tändstift och växellådsolja</li>
+                        <li>Rostlagning och lackarbete</li>
+                        <li>Insug och polering</li>
+                        <li>Undersöka godkänd LED-belysning</li>
+                    </ul>
+
+                </div>
+
+            </article>
+
+
+            <!-- Andra projektkortet använder samma struktur
+                 och klasser som det första -->
+
+            <article class="project-card" id="bmw">
+
+                <img src="images/bmw.webp"
+                     alt="Silverfärgad BMW E90 320i"
+                     class="project-image"
+                     loading="lazy">
+
+                <div class="project-info">
+
+                    <p class="status">02 FAMILJEPROJEKT</p>
+
+                    <h3>BMW E90 320i</h3>
+
+                    <p class="spec">2006 · Silver · Pappas bil</p>
+
+                    <p>
+                        En idé om att ge bilen ett sportigare
+                        utseende med detaljer som passar
+                        bilens ursprungliga design.
+                    </p>
+
+                    <h4>Framtida planer</h4>
+
+                    <ul>
+                        <li>Frontläpp, bakläpp och spoiler</li>
+                        <li>M-inspirerat stylingpaket</li>
+                        <li>Passande fälgar och bredare däck</li>
+                        <li>Kolfiberdetaljer</li>
+                    </ul>
+
+                </div>
+
+            </article>
+
+
+            <!-- Tredje projektkortet visar mitt framtida Caddy-projekt -->
+
+            <article class="project-card" id="caddy">
+
+                <img src="images/caddy.webp"
+                     alt="Röd Volkswagen Caddy pickup med svarta fälgar"
+                     class="project-image"
+                     width="1024"
+                     height="768"
+                     loading="lazy">
+
+                <div class="project-info">
+
+                    <p class="status">03 FRAMTIDA PROJEKT</p>
+
+                    <h3>VW Caddy Pickup</h3>
+
+                    <p class="spec">Äldre pickup · Mini Off-road</p>
+
+                    <p>
+                        Jag vill utveckla idén om en liten,
+                        enkel pickup med ett robust och
+                        unikt offroad-inspirerat utseende.
+                    </p>
+
+                    <h4>Koncept och idéer</h4>
+
+                    <ul>
+                        <li>Grövre däck och fälgar</li>
+                        <li>Undersöka markfrigång och fjädring</li>
+                        <li>Skyddande karossdetaljer</li>
+                        <li>Praktisk lastyta och ny färgsättning</li>
+                    </ul>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <p class="note">
+            Projektens framtida ändringar ska kontrolleras mot
+            säkerhetskrav och fordonsregler innan de genomförs.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+        <!-- Section innehåller min planering för framtida projekt -->
+        <section class="section projects" id="roadmap">
+
+            <div class="container">
+
+                <p class="eyebrow">FUTURE ROADMAP</p>
+
+                <h2>Framtida projektplan</h2>
+
+                <!-- Ol används för att skapa en numrerad lista
+                     eftersom projekten har en planerad ordning -->
+                <ol class="roadmap-container">
+
+                    <li>
+
+                        <h3>Verktyg</h3>
+
+                        <p>Bygga upp ett startkit och planera arbetet.</p>
+
+                    </li>
+
+                    <li>
+
+                        <h3>Audi</h3>
+
+                        <p>Dokumentera service och undersöka rost och lack.</p>
+
+                    </li>
+
+                    <li>
+
+                        <h3>BMW</h3>
+
+                        <p>Planera sportigare styling med bilägarens tillstånd.</p>
+
+                    </li>
+
+                    <li>
+
+                        <h3>Caddy</h3>
+
+                        <p>Utveckla offroad-konceptet och en realistisk budget.</p>
+
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+
+        <!-- Section innehåller information om webbplatsen
+             och hur jag hanterar bilder och integritet -->
+        <section class="section container" id="about">
+
+            <h2>Om Garage Journal</h2>
+
+            <p>
+                Garage Journal är mitt slutprojekt i Webbutveckling 1.
+                Syftet är att samla mitt bilintresse och visa hur
+                olika idéer kan utvecklas till riktiga projekt.
+            </p>
+
+            <h3>Integritet och bilder</h3>
+
+            <p>
+                Webbplatsen har inget kontaktformulär, ingen inloggning
+                och inga egna spårningsverktyg. Bildspelet laddas från
+                jsDelivr och publiceringen planeras på GitHub Pages,
+                som kan behandla tekniska besöksuppgifter.
+                De tillfälliga illustrationerna ersätts med material
+                som jag har rätt att publicera.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer innehåller information och länkar
+         som placeras längst ner på sidan -->
+    <footer class="footer">
+
+        <!-- Div grupperar sidfotens tre delar -->
+        <div class="container footer-container">
+
+            <!-- Första delen innehåller logotypen -->
+            <a href="#home" class="logo">
+
+                <img src="images/logo.svg"
+                     alt="Garage Journal – startsida"
+                     width="190"
+                     height="54">
+
+            </a>
+
+            <!-- Andra delen innehåller information om webbplatsen -->
+            <p>Garage Journal · Webbutveckling 1</p>
+
+            <!-- Tredje delen innehåller en länk tillbaka till toppen -->
+            <a href="#home">Till toppen ↑</a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Script kopplar HTML-filen till Splides JavaScript
+         Biblioteket laddas före min egen JavaScript-fil -->
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+
+    <!-- Kopplar HTML-filen till script.js -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

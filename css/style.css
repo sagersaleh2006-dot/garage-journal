@@ -301,9 +301,9 @@ img {
 }
 
 
-/* Color ändrar länkens färg till gul */
+/* Color ändrar länkarna i bildspelet och integritetstexten till gul */
 
-.slide-text a {
+.slide-text a, #about a {
     color: #F3C545;
 }
 

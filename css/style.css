@@ -382,12 +382,20 @@ img {
     object-fit: cover;
 }
 
+.project-image-link {
+    display: block;
+}
+
 
 /* PROJEKTINFORMATION
    Padding skapar utrymme runt innehållet */
 
 .project-info {
     padding: 20px;
+}
+
+.project-info .button {
+    margin-top: 20px;
 }
 
 
